@@ -50,8 +50,8 @@
         "end_at": null
       },
       "target": {
-        "user_type": "beta",
-        "channel": "all",
+        "user_type": "all",
+        "channel": "beta",
         "platforms": ["android", "ios"],
         "max_build": 501
       },
