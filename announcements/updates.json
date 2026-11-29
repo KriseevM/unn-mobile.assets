@@ -16,7 +16,7 @@
         "user_type": "all",
         "channel": "all",
         "platforms": ["android", "ios"],
-        "max_build": 471
+        "max_build": 500
       },
       "policy": {
         "frequency": "once_per_day",
