@@ -1,3 +1,41 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "update_0_7_1_available",
+      "enabled": true,
+      "badge": "ОБНОВЛЕНИЕ",
+      "animation": "default",
+      "title": "Доступна новая версия UNN Mobile!",
+      "text": "В новой сборке добавлены динамические виджеты и улучшена работа ленты.",
+      "images": [],
+      "period": {
+        "start_at": "2026-11-25",
+        "end_at": null
+      },
+      "target": {
+        "user_type": "all",
+        "channel": "all",
+        "platforms": ["android", "ios"],
+        "max_build": 471
+      },
+      "policy": {
+        "frequency": "once_per_day",
+        "max_shows": 3,
+        "stop_on_action": true,
+        "stop_on_dismiss": true
+      },
+      "action": {
+        "label": "Обновить",
+        "urls": {
+          "ios": "https://apps.apple.com/app/...",
+          "regular": "https://github.com/BitCodersNN/unn-mobile/releases/latest",
+          "regularTest": "https://t.me/unn_mobile_beta",
+          "rustore": "https://www.rustore.ru/catalog/app/...",
+          "rustoreTest": "https://www.rustore.ru/catalog/app/...-beta",
+          "googlePlay": "https://play.google.com/store/apps/details?id=...",
+          "googlePlayTest": "https://play.google.com/apps/testing/..."
+        }
+      }
+    }
+  ]
 }
